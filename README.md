@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Opa, eu sou o João Cabral: software engineer, AI and data automation, game dev, with my pixel art goat waving" />
+  <img src="assets/banner.svg" width="100%" alt="Opa, eu sou o João Cabral: software engineer, sports and data, AI, with my pixel art goat waving" />
 </p>
 
 <h1 align="center">Sup, I'm Cabral! ⚡</h1>
 
 <p align="center">
-I'm a software engineer from Santa Catarina, Brazil, working with AI and data automation. I like building things from scratch, making them look good and putting them in front of people to use or play.
+I'm a software engineer from Santa Catarina, Brazil, working with AI and data automation. My favorite projects mix sports and data: one about the NBA, one about football.
 </p>
 
 <p align="center">
@@ -16,9 +16,20 @@ I'm a software engineer from Santa Catarina, Brazil, working with AI and data au
 
 ---
 
-### Why the goat
+### Sports and data
 
-People have called me Cabral since school. That turned into Cabra, which is Portuguese for goat, and Cabra turned into GOAT. So: **thxcabra**, "the cabra". The goat in the banner is my own pixel art.
+| Project | What it is | Stack |
+|---|---|---|
+| [**Magnifyer Glass**](https://github.com/thxcabra/Magnifyer-Glass) | An NBA site in Portuguese and English: scores, box scores, standings, the playoff bracket, teams, players and drafts, with data from 2021-22 to 2025-26. Every player gets a play-style archetype. | Next.js · React · FastAPI · Supabase |
+| [**PitchIQ**](https://github.com/thxcabra/PitchIQ) | European football, 2025-26 season: search players, compare two of them or ask a question in English or Portuguese. The LLM only reads the question; every number comes from code. | Python · FastAPI · React · TypeScript · Gemini |
+
+### Other projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**MOIC Digital website**](https://www.moicdigital.com) | The agency's site, with cases, a blog and lead forms that go straight into the CRM. | Astro · Cloudflare |
+| [**CallSync**](https://github.com/thxcabra/CallSync) | Turns client call recordings into notes and tasks in Notion. | TypeScript · Express · React · Gemini · Supabase |
+| [**Furioso-Bot**](https://github.com/thxcabra/Furioso-Bot) | A Telegram bot that talks like a FURIA fan and searches the web before answering about facts. | Python · OpenRouter · Tavily |
 
 ### My portfolio is also a game
 
@@ -34,19 +45,17 @@ A Pokémon FireRed Pokémon Center inside a Game Boy Advance, rebuilt in the bro
 
 ### What I do
 
-I'm an Intelligence Engineer at MOIC Digital: I build automations and AI products, internal and for clients, and take each one from the problem to production. Most of my code is Python and TypeScript, with C# and Unity for games. Before that I ran social media for Web3 clients, so I also know how to read an audience and launch a product. And I design: UI, branding, pixel art and low poly.
+I'm an Intelligence Engineer at MOIC Digital: I build automations and AI products, internal and for clients, and take each one from the problem to production. Most of my code is Python and TypeScript, with C# and Unity when I'm studying games. Before that I ran social media for Web3 clients, so I also know how to read an audience and launch a product. And I design: UI, branding, pixel art and low poly.
 
-### Featured projects
+### Tech stack
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Magnifyer Glass**](https://github.com/thxcabra/Magnifyer-Glass) | An NBA site: live scores, box scores, play-by-play, standings, playoff bracket, team and player pages and a play-style "archetype" classifier. | Next.js · React · FastAPI · Supabase · scikit-learn |
-| [**PitchIQ**](https://github.com/thxcabra/PitchIQ) | Football analytics for the 2025-26 European season: player, team and competition profiles, head-to-head comparison and a bilingual "Ask PitchIQ" chat where the LLM only reads the question and the numbers come from deterministic code. | Python · FastAPI · React · TypeScript · Gemini · Docker |
-| [**Portfolio**](https://thxcabra.github.io/portfolio/) | My portfolio in two parts: a main page with my drawings, an RPG skill sheet with a d20, PS1-style low poly pieces and a few secrets, and [a game](https://thxcabra.github.io/portfolio/jogar), a Pokémon FireRed Pokémon Center inside a Game Boy Advance, rebuilt in the browser with numbers taken from the game's decompilation and music synthesized from the game's own data ([code](https://github.com/thxcabra/portfolio)). | JavaScript · HTML/CSS · three.js · Python asset pipeline |
-| [**Replai**](https://github.com/thxcabra/replai) | A Chrome extension that finds the X and LinkedIn conversations worth replying to and drafts replies in the brand's own voice. | TypeScript · Preact · Supabase · Gemini · Anthropic |
-| [**CallSync**](https://github.com/thxcabra/CallSync) | Upload a sales call (audio or transcript) and get a structured analysis (summary, sentiment, tasks, feedback) synced to Notion. | TypeScript · Express · React · Gemini · Supabase · Notion API |
-| [**Furioso-Bot**](https://github.com/thxcabra/Furioso-Bot) | A Telegram bot that answers like a FURIA Esports fan, with a classify → search → reply LLM pipeline over trusted sources. | Python · python-telegram-bot · OpenRouter · Tavily |
-| [**MOIC Digital website**](https://www.moicdigital.com) | The agency's website: content-driven pages and blog, SEO, lead forms straight into the CRM, deployed on the edge with a staging → production review flow. | Astro · HTML · Cloudflare · CRM |
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, C#, Git. Web and data: React, Next.js, FastAPI, Supabase, Google Cloud, BigQuery, Docker. Games and design: Unity, GameMaker, Blender, Blockbench, Aseprite, Photoshop, Figma. AI and automation: LLMs, Gemini, Anthropic, data pipelines." />
+</p>
+
+### Why the goat
+
+People have called me Cabral since school. That turned into Cabra, which is Portuguese for goat, and Cabra turned into GOAT. So: **thxcabra**, "the cabra". The goat in the banner is my own pixel art.
 
 ### Games that made me
 
@@ -73,16 +82,20 @@ Analog horror and ARGs: The Mandela Catalogue, Vita Carnis, Searching For A Worl
 
 Pokémon cards, manga, comics, and football and basketball jerseys.
 
-### Tech stack
+<details>
+<summary><b>Em português</b></summary>
+<br>
 
-<p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, C#, Git. Web and data: React, Next.js, FastAPI, Supabase, Google Cloud, BigQuery, Docker. Games and design: Unity, GameMaker, Blender, Blockbench, Aseprite, Photoshop, Figma. AI and automation: LLMs, Gemini, Anthropic, data pipelines." />
-</p>
+Sou engenheiro de software de Santa Catarina e trabalho com IA e automação de dados na MOIC Digital. Os projetos que eu mais curto misturam esporte e dados: o [Magnifyer Glass](https://github.com/thxcabra/Magnifyer-Glass) é de NBA, e o [PitchIQ](https://github.com/thxcabra/PitchIQ) é de futebol europeu. Jogos eu estudo e curto muito, tanto que [meu portfólio é um Centro Pokémon](https://thxcabra.github.io/portfolio/jogar).
+
+Quero trabalhar com esporte e dados. Se é a sua área, ou se o assunto for jogo, meu e-mail está lá em cima.
+
+</details>
 
 ---
 
 <p align="center">
-  <i>I want to work in game production, and I really like projects that mix sports and data. If you're making either, my email is up top.</i>
+  <i>I want to work with sports and data. If that's what you do, or you just want to talk games, my email is up top.</i>
 </p>
 
 <sub>The goat is my own pixel art. The banner and the stack are drawn from code (<code>tools/art.py</code>) in my portfolio's colours, and the GBA recording comes from the portfolio itself.</sub>
