@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Opa, eu sou o João Cabral: software engineer, sports and data, AI, with my pixel art goat waving" />
+  <img src="assets/banner.svg" width="100%" alt="Opa, eu sou o João Cabral: software engineer, sports and data, game dev, with my pixel art goat waving" />
 </p>
 
 <h1 align="center">Sup, I'm Cabral! ⚡</h1>
