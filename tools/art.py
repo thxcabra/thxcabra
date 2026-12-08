@@ -107,8 +107,8 @@ def banner(display, vt, goat):
     gx, gy = 1030 - gw // 2, h - gh - 18
     hello = display.path('OPA, EU SOU O', 62, 96, 34)
     name = display.path('JOÃO CABRAL.', 58, 196, 80)
-    role = vt.path('Software Engineer · Sports & Data · Game Dev', 64, 262, 30)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="João Cabral, software engineer, sports and data, game dev, with his pixel art goat waving">
+    role = vt.path('Software Engineer · Sports & Data', 64, 262, 30)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="João Cabral, software engineer, sports and data, with his pixel art goat waving">
 <defs>{GRAIN}<clipPath id="card"><rect width="{w}" height="{h}" rx="24"/></clipPath></defs>
 <g clip-path="url(#card)">
 <rect width="{w}" height="{h}" fill="{PURPLE}"/>

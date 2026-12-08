@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Opa, eu sou o João Cabral: software engineer, sports and data, game dev, with my pixel art goat waving" />
+  <img src="assets/banner.svg" width="100%" alt="Opa, eu sou o João Cabral: software engineer, sports and data, with my pixel art goat waving" />
 </p>
 
 <h1 align="center">Sup, I'm Cabral! ⚡</h1>
 
 <p align="center">
-I'm a software engineer from Santa Catarina, Brazil, working with AI and data automation. My favorite projects mix sports and data: one about the NBA, one about football.
+I'm a software engineer from Santa Catarina, Brazil, working with AI and data automation. My favorite projects mix sports and data: one about the NBA, one about football. I'm also studying game development, with Unity and GameMaker, and I make pixel art and low poly models.
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ A Pokémon FireRed Pokémon Center inside a Game Boy Advance, rebuilt in the bro
 
 ### What I do
 
-I'm an Intelligence Engineer at MOIC Digital: I build automations and AI products, internal and for clients, and take each one from the problem to production. Most of my code is Python and TypeScript, with C# and Unity when I'm studying games. Before that I ran social media for Web3 clients, so I also know how to read an audience and launch a product. And I design: UI, branding, pixel art and low poly.
+I'm an Intelligence Engineer at MOIC Digital: I build automations and AI products, internal and for clients, and take each one from the problem to production. Most of my code is Python and TypeScript, plus C# in Unity. Before that I ran social media for Web3 clients, so I also know how to read an audience and launch a product. And I design: UI, branding, pixel art and low poly.
 
 ### Tech stack
 
@@ -86,7 +86,7 @@ Pokémon cards, manga, comics, and football and basketball jerseys.
 <summary><b>Em português</b></summary>
 <br>
 
-Sou engenheiro de software de Santa Catarina e trabalho com IA e automação de dados na MOIC Digital. Os projetos que eu mais curto misturam esporte e dados: o [Magnifyer Glass](https://github.com/thxcabra/Magnifyer-Glass) é de NBA, e o [PitchIQ](https://github.com/thxcabra/PitchIQ) é de futebol europeu. Jogos eu estudo e curto muito, tanto que [meu portfólio é um Centro Pokémon](https://thxcabra.github.io/portfolio/jogar).
+Sou engenheiro de software de Santa Catarina e trabalho com IA e automação de dados na MOIC Digital. Os projetos que eu mais curto misturam esporte e dados: o [Magnifyer Glass](https://github.com/thxcabra/Magnifyer-Glass) é de NBA, e o [PitchIQ](https://github.com/thxcabra/PitchIQ) é de futebol europeu. Também estudo desenvolvimento de jogos, com Unity e GameMaker, e faço pixel art e low poly. Até [meu portfólio é um Centro Pokémon](https://thxcabra.github.io/portfolio/jogar).
 
 Quero trabalhar com esporte e dados. Se é a sua área, ou se o assunto for jogo, meu e-mail está lá em cima.
 
